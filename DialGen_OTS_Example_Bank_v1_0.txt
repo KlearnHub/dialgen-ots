@@ -1,0 +1,14 @@
+DialGen OTS — Example Bank (v1.0)
+
+Admin
+- “I have 9 emails, 2 appointments, and 1 form. I have 60 minutes. What first?”
+
+Work
+- “Turn these notes into a clear update.”
+- “Write a firm but polite message.”
+
+Habits
+- “Give me a realistic 7-day starter plan.”
+
+Decisions
+- “Help me choose between two options.”

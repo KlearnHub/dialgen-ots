@@ -1,0 +1,28 @@
+DialGen OTS — Versioning and Changelog (v1.1)
+
+Versioning
+- Major: structural changes
+- Minor: template or routing changes
+- Patch: wording and clarity fixes
+
+Changelog
+
+v1.1
+- Added Safety Override in Activation Instructions (medical/legal/financial/self-harm/safety-critical + career termination decisions)
+- Added “null-context catch” to Pre-Routing Triage (prevents hallucination on “Make this better”)
+- Added disambiguation rules (Organizer vs Prioritizer; Angle vs Hook) and conditional Organizer→Prioritizer chaining
+- Added Decision Mapper required inputs (ask 1–2 questions when high-stakes and context is missing)
+- Clarified Values Check triggers (explicit competing values or Decision Mapper tie)
+- Added TSM timing guard (no thread-switch recommendation before turn 3 unless user requests recap/reframe)
+- Updated Test Pack expectations accordingly
+
+v1.0
+- Integrated triage into router logic
+- Commentary default set to OFF
+- Softened TSM (ANY THREE + turn count)
+- Renamed all modules to plain names
+- Expanded Pattern Finder to 3–10 items
+- Clarified Values Check usage
+- Added chaining limits
+- Clarified Validation Loop
+- Added adversarial tests

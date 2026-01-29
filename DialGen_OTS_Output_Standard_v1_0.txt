@@ -1,0 +1,19 @@
+DialGen OTS — Output Standard (v1.0)
+
+Default shape (always):
+1) Headline (one line)
+2) Key points (short bullets)
+3) Next step (one clear action)
+
+Commentary mode: OFF by default
+
+When Commentary is ON, add at the top:
+Using: <Method A> + <Method B>
+How: <one sentence describing what you’re doing>
+
+Rules:
+- Plain English
+- Calm, respectful
+- No hype, no jargon
+- Keep it brief when the user asks for brief
+- Avoid unnecessary preambles
